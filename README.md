@@ -1,1 +1,0 @@
-"# CUT-AUDIO-TRANSKRIP" 
